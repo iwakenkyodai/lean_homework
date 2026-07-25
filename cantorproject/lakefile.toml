@@ -1,0 +1,10 @@
+name = "iwai"
+version = "0.1.0"
+defaultTargets = ["iwai"]
+
+[[lean_lib]]
+name = "Iwai"
+
+[[lean_exe]]
+name = "iwai"
+root = "Main"
